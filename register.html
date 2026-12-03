@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee House - Register</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+<header>
+    <h1>Coffee House</h1>
+    <nav>
+        <a href="index.html">Ballina</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">Rreth nesh</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+    </nav>
+</header>
+<main>
+<section class="form-box">
+    <h2>Register</h2>
+    <form class="demo-form">
+        <label for="name">Emri</label>
+        <input id="name" type="text" required>
+        <label for="email">Email</label>
+        <input id="email" type="email" required>
+        <label for="password">Fjalëkalimi</label>
+        <input id="password" type="password" required minlength="6">
+        <button class="show-password" type="button">Show Password</button>
+        <label for="favorite">Kafeja e preferuar</label>
+        <select id="favorite"><option>Espresso</option><option>Macchiato</option><option>Cappuccino</option></select>
+        <fieldset><legend>Preferenca</legend>
+            <label><input type="radio" name="preference" value="hot" required> Kafe e ngrohtë</label>
+            <label><input type="radio" name="preference" value="cold"> Kafe e ftohtë</label>
+        </fieldset>
+        <label><input type="checkbox" required> Pajtohem me kushtet e demonstrimit.</label>
+        <button type="submit">Regjistrohu</button>
+        <p class="message" aria-live="polite"></p>
+    </form>
+</section>
+</main>
+<footer><p>Coffee House | 2026</p></footer>
+</body>
+</html>
