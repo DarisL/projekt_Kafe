@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kafe Dielli | Hyrja</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap header-bar">
+      <a class="logo" href="index.html"><span class="sun"></span>Kafe Dielli</a>
+      <button class="menu-btn" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
+      <nav id="menu">
+        <ul>
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="menu.html">Menuja</a></li>
+          <li><a href="rreth-nesh.html">Rreth nesh</a></li>
+          <li><a class="active" href="login.html">Hyr</a></li>
+          <li><a href="register.html">Regjistrohu</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap form-page">
+      <form id="login-form">
+        <h1>Hyrja</h1>
+        <label>
+          Email
+          <input type="email" id="email" name="email">
+        </label>
+        <label>
+          Fjalëkalimi
+          <span class="password-row">
+            <input type="password" id="password" name="password">
+            <button class="toggle-password" type="button" data-target="password">Shfaq</button>
+          </span>
+        </label>
+        <label class="check">
+          <input type="checkbox" name="kujto"> Më kujto
+        </label>
+        <p class="form-message" id="form-message"></p>
+        <button class="btn" type="submit">Hyr</button>
+        <p>Nuk keni llogari? <a href="register.html">Regjistrohuni</a></p>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap footer-bar">
+      <div>
+        <strong>Kafe Dielli</strong>
+        <p>Bregu Diellit, Prishtinë</p>
+      </div>
+      <div>
+        <strong>Orari</strong>
+        <p>Hënë – Premte: 08:00 – 22:00</p>
+        <p>Shtunë: 09:00 – 23:00</p>
+        <p>Diel: 10:00 – 20:00</p>
+      </div>
+      <div>
+        <strong>Kontakt</strong>
+        <p>044 200 310</p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
