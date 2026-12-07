@@ -1,46 +1,113 @@
 <!DOCTYPE html>
 <html lang="sq">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Coffee House - Register</title>
-    <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kafe Dielli | Regjistrimi</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header>
-    <h1>Coffee House</h1>
-    <nav>
-        <a href="index.html">Ballina</a>
-        <a href="menu.html">Menu</a>
-        <a href="about.html">Rreth nesh</a>
-        <a href="login.html">Login</a>
-        <a href="register.html">Register</a>
-    </nav>
-</header>
-<main>
-<section class="form-box">
-    <h2>Register</h2>
-    <form class="demo-form">
-        <label for="name">Emri</label>
-        <input id="name" type="text" required>
-        <label for="email">Email</label>
-        <input id="email" type="email" required>
-        <label for="password">Fjalëkalimi</label>
-        <input id="password" type="password" required minlength="6">
-        <button class="show-password" type="button">Show Password</button>
-        <label for="favorite">Kafeja e preferuar</label>
-        <select id="favorite"><option>Espresso</option><option>Macchiato</option><option>Cappuccino</option></select>
-        <fieldset><legend>Preferenca</legend>
-            <label><input type="radio" name="preference" value="hot" required> Kafe e ngrohtë</label>
-            <label><input type="radio" name="preference" value="cold"> Kafe e ftohtë</label>
+  <header>
+    <div class="wrap header-bar">
+      <a class="logo" href="index.html"><span class="sun"></span>Kafe Dielli</a>
+      <button class="menu-btn" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
+      <nav id="menu">
+        <ul>
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="menu.html">Menuja</a></li>
+          <li><a href="rreth-nesh.html">Rreth nesh</a></li>
+          <li><a href="login.html">Hyr</a></li>
+          <li><a class="active" href="register.html">Regjistrohu</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap form-page">
+      <form id="register-form">
+        <h1>Regjistrimi</h1>
+        <div class="row">
+          <label>
+            Emri
+            <input type="text" name="emri">
+          </label>
+          <label>
+            Mbiemri
+            <input type="text" name="mbiemri">
+          </label>
+        </div>
+        <label>
+          Email
+          <input type="email" name="email">
+        </label>
+        <label>
+          Telefoni
+          <input type="tel" name="tel">
+        </label>
+        <label>
+          Fjalëkalimi
+          <span class="password-row">
+            <input type="password" id="password" name="password">
+            <button class="toggle-password" type="button" data-target="password">Shfaq</button>
+          </span>
+        </label>
+        <label>
+          Përsërit fjalëkalimin
+          <span class="password-row">
+            <input type="password" id="again" name="again">
+            <button class="toggle-password" type="button" data-target="again">Shfaq</button>
+          </span>
+        </label>
+        <label>
+          Qyteti
+          <select name="qyteti">
+            <option value="">Zgjidhni</option>
+            <option>Prishtinë</option>
+            <option>Prizren</option>
+            <option>Pejë</option>
+            <option>Gjakovë</option>
+          </select>
+        </label>
+        <label>
+          Ditëlindja
+          <input type="date" name="ditelindja">
+        </label>
+        <fieldset>
+          <legend>Çfarë pini më shpesh?</legend>
+          <label><input type="radio" name="preferenca" value="kafe" checked> Kafe</label>
+          <label><input type="radio" name="preferenca" value="caj"> Çaj</label>
         </fieldset>
-        <label><input type="checkbox" required> Pajtohem me kushtet e demonstrimit.</label>
-        <button type="submit">Regjistrohu</button>
-        <p class="message" aria-live="polite"></p>
-    </form>
-</section>
-</main>
-<footer><p>Coffee House | 2026</p></footer>
+        <label class="check">
+          <input type="checkbox" name="kushtet"> Pajtohem me rregullat
+        </label>
+        <p class="form-message" id="form-message"></p>
+        <button class="btn" type="submit">Regjistrohu</button>
+        <p>Keni llogari? <a href="login.html">Hyni</a></p>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap footer-bar">
+      <div>
+        <strong>Kafe Dielli</strong>
+        <p>Bregu Diellit, Prishtinë</p>
+      </div>
+      <div>
+        <strong>Orari</strong>
+        <p>Hënë – Premte: 08:00 – 22:00</p>
+        <p>Shtunë: 09:00 – 23:00</p>
+        <p>Diel: 10:00 – 20:00</p>
+      </div>
+      <div>
+        <strong>Kontakt</strong>
+        <p>044 200 310</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
 </body>
 </html>
