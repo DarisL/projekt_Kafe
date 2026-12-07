@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4efe8;
+  color: #2b211b;
+  line-height: 1.5;
+}
+
+a {
+  color: #7a4a2b;
+}
+
+h1, h2, h3, .logo {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #3f2a1d;
+}
+
+h1, h2, h3 {
+  margin: 0 0 8px;
+}
+
+p {
+  margin: 0 0 10px;
+}
+
+.wrap {
+  width: min(980px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+header {
+  background: #fffdf9;
+  border-bottom: 1px solid #e6d9cc;
+}
+
+.header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 68px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #3f2a1d;
+  text-decoration: none;
+  font-size: 24px;
+}
+
+.sun {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #e2a04a;
+}
+
+.menu-btn {
+  display: none;
+  width: 40px;
+  height: 36px;
+  border: 1px solid #e6d9cc;
+  border-radius: 8px;
+  background: white;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.menu-btn span {
+  display: block;
+  width: 16px;
+  height: 2px;
+  background: #3f2a1d;
+}
+
+nav ul {
+  display: flex;
+  gap: 18px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #3f2a1d;
+  text-decoration: none;
+}
+
+nav a.active {
+  color: #9a5c2e;
+  border-bottom: 2px solid #c17a45;
+}
