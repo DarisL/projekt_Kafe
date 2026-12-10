@@ -45,3 +45,48 @@ if (loginForm) {
     showMessage("Hyrja u krye. Mirë se vini, " + user.emri + ".", true);
   });
 }
+if (registerForm) {
+  registerForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const emri = registerForm.emri.value.trim();
+    const email = registerForm.email.value.trim().toLowerCase();
+    const password = registerForm.password.value;
+    const again = registerForm.again.value;
+
+    if (!emri || !email || !registerForm.tel.value.trim() || !registerForm.qyteti.value || !password) {
+      showMessage("Plotësoni fushat e detyrueshme.", false);
+      return;
+    }
+
+    if (password.length < 6) {
+      showMessage("Fjalëkalimi duhet të ketë të paktën 6 shkronja.", false);
+      return;
+    }
+
+    if (password !== again) {
+      showMessage("Fjalëkalimet nuk përputhen.", false);
+      return;
+    }
+
+    if (!registerForm.kushtet.checked) {
+      showMessage("Duhet të pajtoheni me rregullat.", false);
+      return;
+    }
+
+    const users = readUsers();
+    if (users.some((item) => item.email === email)) {
+      showMessage("Ky email është i regjistruar.", false);
+      return;
+    }
+
+    users.push({
+      emri: emri,
+      email: email,
+      password: password,
+      qyteti: registerForm.qyteti.value
+    });
+    localStorage.setItem("users", JSON.stringify(users));
+    registerForm.reset();
+    showMessage("U regjistruat. Tani mund të hyni.", true);
+  });
+}
